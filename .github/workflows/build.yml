@@ -1,8 +1,6 @@
 name: Build Modules
 
 on:
-  schedule:
-    - cron: "37 * * * *"
   workflow_dispatch:
     inputs:
       only_apps:
