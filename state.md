@@ -1,11 +1,6 @@
-Patches: anddea/patches-4.3.0-dev.2.mpp  
-Patches: sashade8-ship-it/patches-1.40.0-dev.22-dualvot.8.3.mpp  
-Patches: MorpheApp/patches-1.40.0-dev.22.mpp  
-YouTube-Music-Extended: 9.15.51 [patches-4.3.0-dev.5.mpp]  
-YouTube-Music-Morphe: 9.15.51 [patches-1.42.1-dev.1.mpp]  
-YouTube-Extended: 21.07.247 [patches-4.3.0-dev.6.mpp]  
-YouTube-Music-Extended (arm64-v8a): 9.15.51 [patches-4.3.0-dev.6.mpp]  
-YouTube-Music-Extended (arm-v7a): 9.15.51 [patches-4.3.0-dev.6.mpp]  
-YouTube-Music-Morphe (arm64-v8a): 9.15.51 [patches-1.44.0-dev.1.mpp]  
-YouTube-Music-Morphe (arm-v7a): 9.15.51 [patches-1.44.0-dev.1.mpp]  
-YouTube-Morphe: 21.16.256 [patches-1.45.0-dev.2-dualvot.8.5.3.mpp]  
+YouTube-Extended: 21.39.525 [patches-1.59.0.mpp]  
+YouTube-Morphe: 21.35.448 [patches-2.5.0-dualvot.8.5.4.mpp]  
+YouTube-Music-Extended (arm64-v8a): 9.40.51 [patches-1.59.0.mpp]  
+YouTube-Music-Extended (arm-v7a): 9.40.51 [patches-1.59.0.mpp]  
+YouTube-Music-Morphe (arm64-v8a): 9.35.54 [patches-2.5.0.mpp]  
+YouTube-Music-Morphe (arm-v7a): 9.35.54 [patches-2.5.0.mpp]  
