@@ -1132,6 +1132,9 @@ build_rv() {
 				if [ -n "${args[gms_vendor]:-}" ]; then
 					patcher_args+=("-O gmsCoreVendorGroupId=${args[gms_vendor]}")
 				fi
+				if [ -n "${args[apk_patcher_args]:-}" ]; then
+					patcher_args+=("${args[apk_patcher_args]}")
+				fi
 			elif [ "$build_mode" = module ]; then
 				patcher_args+=("-d \"${microg_patch}\"")
 			fi

@@ -17,6 +17,7 @@ archive-dlurl = "https://archive.org/download/crimsonman/apks/com.google.android
 excluded-patches = "'Patches update notice'"
 addon-patches = "bin/update-check.mpp"
 gms-vendor = "app.morphe"
+apk-patcher-args = '-O packageNameYouTube=anddea.youtube.test'
 
 [YouTube-Music-Extended]
 enabled = true
@@ -34,6 +35,7 @@ included-patches = "'Disable music video in album'"
 excluded-patches = "'Patches update notice'"
 addon-patches = "bin/update-check.mpp"
 gms-vendor = "app.morphe"
+apk-patcher-args = '-O packageNameYouTubeMusic=anddea.youtube.music.test'
 
 [YouTube-Morphe]
 enabled = true
@@ -48,6 +50,7 @@ archive-dlurl = "https://archive.org/download/crimsonman/apks/com.google.android
 # apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/youtube"
 addon-patches = "bin/update-check.mpp"
 patcher-args = '-e "Custom branding" -O appIcon=original'
+apk-patcher-args = '-e "Clone app" -O packageName=app.morphe.android.youtube.test'
 
 [YouTube-Music-Morphe]
 enabled = true
@@ -63,3 +66,4 @@ archive-dlurl = "https://archive.org/download/crimsonman/apks/com.google.android
 # apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/youtube-music"
 addon-patches = "bin/update-check.mpp"
 patcher-args = '-e "Custom branding" -O appIcon=original'
+apk-patcher-args = '-e "Clone app" -O packageName=app.morphe.android.apps.youtube.music.test'
