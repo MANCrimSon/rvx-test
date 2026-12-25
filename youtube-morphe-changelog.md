@@ -1,13 +1,24 @@
 ## YouTube Morphe
-* **Version:** v21.16.256 (p1.45.0-dev.2-dualvot.8.5.3 b41)
-* **Release:** [#41](https://github.com/MANCrimSon/rvx-test/releases/tag/41)
+* **Version:** v21.35.448 (p2.8.0-dev.5-dualvot.8.6.1 b44)
+* **Release:** [#44](https://github.com/MANCrimSon/rvx-test/releases/tag/44)
 
 ### Release Notes:
-YouTube-Morphe: 21.16.256  
+YouTube-Extended: 21.49.128  
+YouTube-Morphe: 21.35.448  
+YouTube-Music-Extended (arm64-v8a): 9.50.51  
+YouTube-Music-Extended (arm-v7a): 9.50.51  
+YouTube-Music-Morphe (arm64-v8a): 9.35.54  
+YouTube-Music-Morphe (arm-v7a): 9.35.54  
 
 Install instructions: [NonRoot](https://github.com/MANCrimSon/rvx-test#nonroot) · [Root](https://github.com/MANCrimSon/rvx-test#root)
   
-CLI: MorpheApp/morphe-desktop/morphe-desktop-1.17.0-dev.8-all.jar  
+CLI: MorpheApp/morphe-desktop/morphe-desktop-2.9.0-dev.1-all.jar  
   
-Patches: sashade8-ship-it/dual-vot-patches/patches-1.45.0-dev.2-dualvot.8.5.3.mpp  
-[Changelog](https://github.com/sashade8-ship-it/dual-vot-patches/releases/tag/v1.45.0-dev.2-dualvot.8.5.3)  
+Patches: lavinhoque33/revanced-patches/patches-1.75.0.mpp  
+[Changelog](https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.75.0)
+
+Patches: sashade8-ship-it/dual-vot-patches/patches-2.8.0-dev.5-dualvot.8.6.1.mpp  
+[Changelog](https://github.com/sashade8-ship-it/dual-vot-patches/releases/tag/v2.8.0-dev.5-dualvot.8.6.1)
+
+Patches: MorpheApp/morphe-patches/patches-2.8.0-dev.5.mpp  
+[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.5)  
